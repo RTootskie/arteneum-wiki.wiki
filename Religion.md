@@ -1,0 +1,1 @@
+Each kingdom has their own religion that they follow, but some religions have seemingly been able to spread more than others.  

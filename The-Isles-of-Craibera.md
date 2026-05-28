@@ -1,0 +1,1 @@
+The isles of Craibera consists of an extension to the Empire of Maressa and 6 city states that have formed a political part they refer to as the Republic of Craibera.

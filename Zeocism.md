@@ -1,4 +1,10 @@
-The religion headed by Castien Vennan
+Can be referred to as the great seven.
+
+The religion known as Zeocism seems to be exploring the world on its own as the word of mouth seems to travel mysteriously without any missionaires. Other religions usually keep to their nation’s borders except the occasional missionary and refer to their gods as their gods. But the sect of Zeocism decided theirs were the high-gods in this balance of nature and needed to be worshipped across the world and some suspect there might be a dark ritual behind their popularity.
+
+Because of the high priest there Castien Vennan there exists a very clear vision of what each of the gods looks like, which may have been a helpful tool for their popularity.
+
+The gods Laha and Sameth depending on the temple you are at may imagine them as either woman or man, this has come from the high priest’s ambiguity, but as that is clearly the will of the gods, they are referred to as them as to not insult.
 
 ## Orena
 <img width="300" height="400" alt="Orena" src="https://github.com/user-attachments/assets/aaddd7f9-568c-4e23-8585-94b534a101a1" />  

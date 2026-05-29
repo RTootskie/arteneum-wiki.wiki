@@ -1,6 +1,6 @@
 Welcome to the world of Arteneum!  
 
-<img width="3072" height="800" alt="Players - WorldMap" src="https://github.com/user-attachments/assets/9129b7ec-0f25-4f25-a4b4-0b3e34aa5175" />
+<img width="1000" height="800" alt="Players - WorldMap" src="https://github.com/user-attachments/assets/9129b7ec-0f25-4f25-a4b4-0b3e34aa5175" />
 
   
 It is currently the year 860.  

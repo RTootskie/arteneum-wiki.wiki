@@ -21,34 +21,40 @@ The gods **Laha** and **Sameth** depending on the temple you are at may imagine 
  
  
 # The Empire
-- Alodel
-Lady of Magic
-- Dorufing
-God of Strength
-- Bezaz
-Goddess of Protection
+* Alodel
+	* Lady of Magic
+* Dorufing
+	* God of Strength
+* Bezaz
+	* Goddess of Protection
 
 # The Lands of Nosea
+* Nature beliefs
 
 # The Saiqal Deserts
+* Carethil
+	* Goddess of the sand
+* Seraph
+	* Goddess of the sea
 
 # The Grand Duchies of Eilienond
+* The god duke Eilienond and his divine bloodline
 
 # The Empire of Maressa
-- Bielel
-Goddess of the Sea
-- Zabin
-God of the Sky
-- Aphiel
-God of the Earth
-- Sielik
-Goddess of the Sun
-- Luthelye
-Goddess of Dreams/Luck
-- Nerwenye
-Lady of Chaos
-- Kusha
-God of Knowledge
+* Bielel
+	* Goddess of the Sea
+* Zabin
+	* God of the Sky
+* Aphiel
+	* God of the Earth
+* Sielik
+	* Goddess of the Sun
+* Luthelye
+	* Goddess of Dreams/Luck
+* Nerwenye
+	* Lady of Chaos
+* Kusha
+	* God of Knowledge
 
 # Isles of Craibera
 Since the Isles of Craibera were colonised by groups from other nations, then you will find followers from the following religions:  
@@ -58,32 +64,33 @@ Since the Isles of Craibera were colonised by groups from other nations, then yo
 * Zeocism
 
 # The Realm of Karnargul
-- Adriel
-Lord of Law
-- Aran
-Lord of Knowledge
-- Sema
-God of Healing
-- Locha
-Lord of Protection
-- Zadkochb
-Lady of Magic
+* Adriel
+	* Lord of Law
+* Aran
+	* Lord of Knowledge
+* Sema
+	* God of Healing
+* Locha
+	* Lord of Protection
+* Zadkochb
+	* Lady of Magic
 
 # The Republic of Formene
-- Rielat
-Goddess of Knowledge
-- Ariel
-Goddess of Coins
-- Bera
-God of Magic
-- Chasa
-Goddess of Trickery
-- Armil
-God of Death
-- Sacha
-Lord of War
+* Rielat
+	* Goddess of Knowledge
+* Ariel
+	* Goddess of Coins
+* Bera
+	* God of Magic
+* Chasa
+	* Goddess of Trickery
+* Armil
+	* God of Death
+* Sacha
+	* Lord of War
 
 # The Sunless Fen
+**Unknown**
 
 # God Relations
 Some religions are known to get along, but some may see unfavourably to helping people from the other religion.

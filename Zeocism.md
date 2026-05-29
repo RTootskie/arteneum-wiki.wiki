@@ -60,16 +60,19 @@ With Hather’s blessing you will truly feel like you can conquer the world, end
 When looking for symbolism find the lute and tankard.  
 
 ## Laha
-**God of Gold**
-**Domain**: Gold
-**Condemns**: Any theft
-**Curses**: The gold you earn will slowly decrease in value, as everytime you need to purchase the prices will rise, when gambling and you would win more than your current worth you always seem to lose.
+<img width="400" height="400" alt="Laha" src="https://github.com/user-attachments/assets/177c6baa-64c2-43ff-a0ca-942bee580a22" />
 
-They are the one who is able to bless with treasure or curse with poverty. He is the one who balances the world of coin.
-
-With Laha’s blessing you will never have to bargain again as you will always have enough to buy to your heart’s desire.
-
-For the symbol of Laha look no further than a gold coin on an index finger.
+  
+**God of Gold**  
+**Domain**: Gold  
+**Condemns**: Any theft  
+**Curses**: The gold you earn will slowly decrease in value, as everytime you need to purchase the prices will rise, when gambling and you would win more than your current worth you always seem to lose.  
+  
+They are the one who is able to bless with treasure or curse with poverty. He is the one who balances the world of coin.  
+  
+With Laha’s blessing you will never have to bargain again as you will always have enough to buy to your heart’s desire.  
+  
+For the symbol of Laha look no further than a gold coin on an index finger.  
 
 ## Sema
 **Goddess of Agriculture**

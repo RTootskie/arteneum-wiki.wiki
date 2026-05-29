@@ -68,7 +68,7 @@ Since the Isles of Craibera were colonised by groups from other nations, then yo
 	* Lord of Law
 * Aran
 	* Lord of Knowledge
-* Sema
+* Penem
 	* God of Healing
 * Locha
 	* Lord of Protection
@@ -78,7 +78,7 @@ Since the Isles of Craibera were colonised by groups from other nations, then yo
 # The Republic of Formene
 * Rielat
 	* Goddess of Knowledge
-* Ariel
+* Amor
 	* Goddess of Coins
 * Bera
 	* God of Magic

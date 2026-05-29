@@ -26,4 +26,4 @@ From the beginning of the world it seems that communion with the gods simply doe
 
 ## Meta impact
 Divine magic is more limited.
-Spells like scrying, sending do not seem to work. Any magic using divination magic that can impact beyond 100 ft of the caster does not work.
+Spells like scrying, sending do not seem to work. Any magic using divination magic that can impact beyond 500 ft of the caster does not work.

@@ -15,7 +15,7 @@ When you have the blessings of Orena on your side you can rest easy knowing that
 When trying to find symbolism of Orena you should look for 3 flowers  
 
 ## Erod
-<img width="300" height="400" alt="Erod" src="https://github.com/user-attachments/assets/b04d8ce3-5f4c-4940-b526-22cf3d1a60d5" />
+<img width="400" height="400" alt="Erod" src="https://github.com/user-attachments/assets/b04d8ce3-5f4c-4940-b526-22cf3d1a60d5" />
 
 **God of Death**  
 **Domains**: Death and Balance  

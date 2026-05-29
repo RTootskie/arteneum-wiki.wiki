@@ -21,6 +21,12 @@ The gods **Laha** and **Sameth** depending on the temple you are at may imagine 
  
  
 # The Empire
+- Alodel
+Lady of Magic
+- Dorufing
+God of Strength
+- Bezaz
+Goddess of Protection
 
 # The Lands of Nosea
 
@@ -29,15 +35,55 @@ The gods **Laha** and **Sameth** depending on the temple you are at may imagine 
 # The Grand Duchies of Eilienond
 
 # The Empire of Maressa
+- Bielel
+Goddess of the Sea
+- Zabin
+God of the Sky
+- Aphiel
+God of the Earth
+- Sielik
+Goddess of the Sun
+- Luthelye
+Goddess of Dreams/Luck
+- Nerwenye
+Lady of Chaos
+- Kusha
+God of Knowledge
 
 # Isles of Craibera
-Since the Isles of Craibera were colonised by groups from other nations, then they simply follow the gods from:
+Since the Isles of Craibera were colonised by groups from other nations, then you will find followers from the following religions:  
 * The Empire of Maressa
 * The Republic of Formene
 * The Realm of Karnargul
+* Zeocism
 
 # The Realm of Karnargul
+- Adriel
+Lord of Law
+- Aran
+Lord of Knowledge
+- Sema
+God of Healing
+- Locha
+Lord of Protection
+- Zadkochb
+Lady of Magic
 
 # The Republic of Formene
+- Rielat
+Goddess of Knowledge
+- Ariel
+Goddess of Coins
+- Bera
+God of Magic
+- Chasa
+Goddess of Trickery
+- Armil
+God of Death
+- Sacha
+Lord of War
 
 # The Sunless Fen
+
+# God Relations
+Some religions are known to get along, but some may see unfavourably to helping people from the other religion.

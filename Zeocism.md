@@ -29,18 +29,19 @@ With the blessing of Erod know that once your mortal body can no longer carry yo
 When looking for Erod’s symbolism look for two chains across eachother.  
 
 ## Selyr
-**God of Time**
-**Domain**: Time 
-**Condemns**: Not known
-**Curses**: Priests of Selyr have said that his punishment is the endless imprisonment in ones worst nightmare for eternity.
-
-The guardian of time. Brother of Erod.
-
-He is the one who regulates the natural clock on all living things. Some have theorised that if Selyr were to fall everyone would be unbound of their biological clock and soon the land would be enveloped in chaos.
-
-With Selyr’s blessing your perception of time will change and you can move at speeds unknown to mortals, making the most use of your time.
-
-When looking for his symbolism find a sun dial.
+<img width="300" height="400" alt="Selyr" src="https://github.com/user-attachments/assets/311611ce-fa4d-4607-a961-f47426757ccc" />  
+**God of Time**  
+**Domain**: Time  
+**Condemns**: Not known  
+**Curses**: Priests of Selyr have said that his punishment is the endless imprisonment in ones worst nightmare for eternity.  
+  
+The guardian of time. Brother of Erod.  
+  
+He is the one who regulates the natural clock on all living things. Some have theorised that if Selyr were to fall everyone would be unbound of their biological clock and soon the land would be enveloped in chaos.  
+  
+With Selyr’s blessing your perception of time will change and you can move at speeds unknown to mortals, making the most use of your time.  
+  
+When looking for his symbolism find a sun dial.  
 
 ## Hather
 **Goddess of Music**

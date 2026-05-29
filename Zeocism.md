@@ -45,16 +45,19 @@ With Selyr’s blessing your perception of time will change and you can move at 
 When looking for his symbolism find a sun dial.  
 
 ## Hather
-**Goddess of Music**
-**Domain**: Freedom
-**Condemns**: Fleeing from your own actions. If your freedom directly causes a death of another you must better the ones that it has left joyless.
+<img width="400" height="400" alt="Hather" src="https://github.com/user-attachments/assets/f92f1bb5-1424-4a0a-bf9b-536525ea4330" />
+
+  
+**Goddess of Music**  
+**Domain**: Freedom  
+**Condemns**: Fleeing from your own actions. If your freedom directly causes a death of another you must better the ones that it has left joyless.  
 **Curses**: Sex will lose its enjoyment, mead will taste like dirt, coin will lose all meaning and simply breathing will feel like a chore.  
-
-She inspires you to live your life to the fullest. She gives dance meaning and alcohol its courage. You must do whatever it is you want to do, without causing death or destruction to another.
-
-With Hather’s blessing you will truly feel like you can conquer the world, endless endurance.
-
-When looking for symbolism find the lute and tankard.
+  
+She inspires you to live your life to the fullest. She gives dance meaning and alcohol its courage. You must do whatever it is you want to do, without causing death or destruction to another.  
+  
+With Hather’s blessing you will truly feel like you can conquer the world, endless endurance.  
+  
+When looking for symbolism find the lute and tankard.  
 
 ## Laha
 **God of Gold**

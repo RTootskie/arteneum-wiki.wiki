@@ -90,7 +90,7 @@ With Sema’s blessing know that you will not go hungry or be unable to farm as 
 Look for the symbol of a pitchfork and a shovel crossing eachother.  
   
 ## Sameth
-<img width="250" height="400" alt="Sameth" src="https://github.com/user-attachments/assets/5781f58a-96ac-4b2b-a314-0f1ef5342ec3" />
+<img width="250" height="400" alt="Sameth" src="https://github.com/user-attachments/assets/e80636b3-50ef-4095-b58e-2d4449b2c01a" />
 
   
 **God of Destiny**  

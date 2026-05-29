@@ -15,16 +15,18 @@ When you have the blessings of Orena on your side you can rest easy knowing that
 When trying to find symbolism of Orena you should look for 3 flowers  
 
 ## Erod
-**God of Death**
-**Domains**: Death and Balance
-**Condemns**: Improper deaths, cheating death.
-**Curses**: When you anger Erod, there have been known cases of instant death with no possibility of retrieveal of spirit.
+<img width="300" height="400" alt="Erod" src="https://github.com/user-attachments/assets/b04d8ce3-5f4c-4940-b526-22cf3d1a60d5" />
 
-He guards the spirits of the dead. He guides to look further than death.
-
-With the blessing of Erod know that once your mortal body can no longer carry your spirit if you have proved yourself to Erod great adventures await you still.
-
-When looking for Erod’s symbolism look for two chains across eachother.
+**God of Death**  
+**Domains**: Death and Balance  
+**Condemns**: Improper deaths, cheating death.  
+**Curses**: When you anger Erod, there have been known cases of instant death with no possibility of retrieveal of spirit.  
+  
+He guards the spirits of the dead. He guides to look further than death.  
+  
+With the blessing of Erod know that once your mortal body can no longer carry your spirit if you have proved yourself to Erod great adventures await you still.  
+  
+When looking for Erod’s symbolism look for two chains across eachother.  
 
 ## Selyr
 **God of Time**

@@ -90,13 +90,16 @@ With Sema’s blessing know that you will not go hungry or be unable to farm as 
 Look for the symbol of a pitchfork and a shovel crossing eachother.  
   
 ## Sameth
-**God of Destiny**
-**Domain**: Destiny and Luck
-**Condemns**: Not Known
-**Curses**: Not Known
+<img width="400" height="400" alt="Sameth" src="https://github.com/user-attachments/assets/5781f58a-96ac-4b2b-a314-0f1ef5342ec3" />
 
-They guard the destiny of each individual. Only Sameth is the master of your destiny and with your belief in them yours will be headed to greatness. Some instead refer to Sameth as the God of Luck.
-
-With Sameth’s blessing know that no sword, arrow or spell will hit you while your destiny with Sameth remains uncomplete.
-
-Look for the symbolism of a circle with a line crossing it.
+  
+**God of Destiny**  
+**Domain**: Destiny and Luck  
+**Condemns**: Not Known  
+**Curses**: Not Known  
+  
+They guard the destiny of each individual. Only Sameth is the master of your destiny and with your belief in them yours will be headed to greatness. Some instead refer to Sameth as the God of Luck.  
+  
+With Sameth’s blessing know that no sword, arrow or spell will hit you while your destiny with Sameth remains uncomplete.  
+  
+Look for the symbolism of a circle with a line crossing it.  

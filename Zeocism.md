@@ -60,7 +60,7 @@ With Hather’s blessing you will truly feel like you can conquer the world, end
 When looking for symbolism find the lute and tankard.  
 
 ## Laha
-<img width="300" height="500" alt="Laha" src="https://github.com/user-attachments/assets/177c6baa-64c2-43ff-a0ca-942bee580a22" />
+<img width="250" height="500" alt="Laha" src="https://github.com/user-attachments/assets/177c6baa-64c2-43ff-a0ca-942bee580a22" />
 
   
 **God of Gold**  

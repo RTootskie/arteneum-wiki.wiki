@@ -1,7 +1,7 @@
 The religion headed by Castien Vennan
 
 ## Orena
-<img width="300" height="300" alt="Orena" src="https://github.com/user-attachments/assets/aaddd7f9-568c-4e23-8585-94b534a101a1" />  
+<img width="300" height="500" alt="Orena" src="https://github.com/user-attachments/assets/aaddd7f9-568c-4e23-8585-94b534a101a1" />  
   
 **Goddess of Life**
 **Domains**: Health and Balance

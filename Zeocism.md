@@ -75,17 +75,20 @@ With Laha’s blessing you will never have to bargain again as you will always h
 For the symbol of Laha look no further than a gold coin on an index finger.  
 
 ## Sema
-**Goddess of Agriculture**
-**Domain**: Livestock, Crops and Growth
-**Condemns**: Cruelty to animals and wastefulness
-**Curses**: You will seem to lose all of your strength, if cursed badly enough you will be unable to even raise your arms.
+<img width="400" height="400" alt="Sema" src="https://github.com/user-attachments/assets/14859fec-7e58-444d-8dbe-b2b3fd02f8e5" />
 
-She guards after our livestock, crop, strength to farm, growth. She promotes growth which has caused some warriors to dedicate to her as their goddess for the growth of their strength.
-
-With Sema’s blessing know that you will not go hungry or be unable to farm as you will have enough to provide and enough strength to complete your obligations.
-
-Look for the symbol of a pitchfork and a shovel crossing eachother.
-
+  
+**Goddess of Agriculture**  
+**Domain**: Livestock, Crops and Growth  
+**Condemns**: Cruelty to animals and wastefulness  
+**Curses**: You will seem to lose all of your strength, if cursed badly enough you will be unable to even raise your arms.  
+  
+She guards after our livestock, crop, strength to farm, growth. She promotes growth which has caused some warriors to dedicate to her as their goddess for the growth of their strength.  
+  
+With Sema’s blessing know that you will not go hungry or be unable to farm as you will have enough to provide and enough strength to complete your obligations.  
+  
+Look for the symbol of a pitchfork and a shovel crossing eachother.  
+  
 ## Sameth
 **God of Destiny**
 **Domain**: Destiny and Luck

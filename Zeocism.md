@@ -3,16 +3,16 @@ The religion headed by Castien Vennan
 ## Orena
 <img width="300" height="400" alt="Orena" src="https://github.com/user-attachments/assets/aaddd7f9-568c-4e23-8585-94b534a101a1" />  
   
-**Goddess of Life**
-**Domains**: Health and Balance
-**Condemns**: Killing when peaceful options exist.
-**Curses**: The curse of Orena brings you sickness, inability to act, but with enough health to not die.
-
-She stands by the protection of life and healing the sick. By her guidance you should help others rise up to live life to their fullest potential. You should not jeopardize a life to save another.
-
+**Goddess of Life**  
+**Domains**: Health and Balance  
+**Condemns**: Killing when peaceful options exist.  
+**Curses**: The curse of Orena brings you sickness, inability to act, but with enough health to not die.  
+  
+She stands by the protection of life and healing the sick. By her guidance you should help others rise up to live life to their fullest potential. You should not jeopardize a life to save another.  
+  
 When you have the blessings of Orena on your side you can rest easy knowing that you will be ailed by no disease or injury and in the case of death a true believer can be awoken by one of Orena’s pristesses.  
-
-When trying to find symbolism of Orena you should look for 3 flowers 
+  
+When trying to find symbolism of Orena you should look for 3 flowers  
 
 ## Erod
 **God of Death**

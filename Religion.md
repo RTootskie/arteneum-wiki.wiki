@@ -92,5 +92,21 @@ Since the Isles of Craibera were colonised by groups from other nations, then yo
 # The Sunless Fen
 **Unknown**
 
+# Dark Ones
+There are dark gods that are condemned by all other religions, who are viewed as simply cults and not true religions as they only promote aggression.  
+  
+* Galote
+	* Lord of Fire
+	* Symbolism: A scarred inner palm
+
+* Makili
+	* Goddess of Magic
+	* Symbolism: Blindness in one eye
+
+* Arachne
+	* Queen of Spiders
+	* Symbolism: A spider
+
+
 # God Relations
 Some religions are known to get along, but some may see unfavourably to helping people from the other religion.
